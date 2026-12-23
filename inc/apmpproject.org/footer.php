@@ -71,7 +71,7 @@
     <!-- End EU compliant -->
     <!-- Begin Casjays Developments Footer -->
     <h6>
-      Copyright 1999 - 2021<br />
+      Copyright 1999 - 2027<br />
       <a href="https://casjay.pro" target="_blank">Casjays Developments</a> and <a href="https://jason.malaks.us"
         target="_blank">Jason M. Hempstead-Malak</a><br />
       Hosting by <a href="https://casjay.pro/hosting" target="_blank">Casjays Developments: Hosting</a><br />
